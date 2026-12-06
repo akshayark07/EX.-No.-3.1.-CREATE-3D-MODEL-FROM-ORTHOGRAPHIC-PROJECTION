@@ -11,36 +11,24 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+* **Start Sketch:** Open a new file, click **Sketch**, and select your sketching plane.
+* **Draw Geometry:** Create the base profile using sketching tools (line, circle, arc, rectangle, polygon, etc.).
+* **Edit & Refine:** Adjust the drawing using modifying tools (cut, trim, mirror, move, etc.).
+* **Verify Dimensions:** Check measurements using the **Inspect** tool.
+* **Finalize Sketch:** Click **Finish Sketch** once the 2D profile is complete.
+* **Create 3D Model:** Use the **Extrude** tool to turn the 2D sketch into a 3D solid.
+* **Generate Drawing Sheet:** Convert the finished 3D model into a 2D drawing sheet following ISO standards.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+
+<img width="1852" height="947" alt="image" src="https://github.com/user-attachments/assets/ddbe4d7b-829f-48f3-b228-e7ea369b2192" />
+
+
+<img width="1072" height="747" alt="image" src="https://github.com/user-attachments/assets/01025d65-bded-42ee-bee6-27709a898f40" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
